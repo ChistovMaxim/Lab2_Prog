@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="600" viewBox="0 0 800 600">
+    <defs>
+        <rect x="0" y="0" width="50" height="50" rx="0" ry="0" id="cell_id"/>
+    </defs>
+    <g id="board" transform="matrix(0.707106781187 0.353553390593 -0.707106781187 0.353553390593 453.033008589 185.095148057)">
+        <g id="light_cells" fill="#efe1c3">
+            <use xlink:href="#cell_id" href="#cell_id" x="0" y="0" transform="rotate(90 25 25)"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="100" y="0" transform="rotate(90 125 25)"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="200" y="0" transform="rotate(90 225 25)"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="50" y="50" transform="rotate(90 75 75)"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="150" y="50" transform="rotate(90 175 75)"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="0" y="100" transform="rotate(90 25 125)"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="100" y="100" transform="rotate(90 125 125)"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="200" y="100" transform="rotate(90 225 125)"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="50" y="150" transform="rotate(90 75 175)"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="150" y="150" transform="rotate(90 175 175)"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="0" y="200" transform="rotate(90 25 225)"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="100" y="200" transform="rotate(90 125 225)"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="200" y="200" transform="rotate(90 225 225)"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="50" y="250" transform="rotate(90 75 275)"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="150" y="250" transform="rotate(90 175 275)"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="0" y="300" transform="rotate(90 25 325)"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="100" y="300" transform="rotate(90 125 325)"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="200" y="300" transform="rotate(90 225 325)"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="50" y="350" transform="rotate(90 75 375)"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="150" y="350" transform="rotate(90 175 375)"/>
+        </g>
+        <g id="dark_cells" fill="#25426c">
+            <use xlink:href="#cell_id" href="#cell_id" x="50" y="0"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="150" y="0"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="0" y="50"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="100" y="50"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="200" y="50"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="50" y="100"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="150" y="100"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="0" y="150"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="100" y="150"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="200" y="150"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="50" y="200"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="150" y="200"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="0" y="250"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="100" y="250"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="200" y="250"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="50" y="300"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="150" y="300"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="0" y="350"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="100" y="350"/>
+            <use xlink:href="#cell_id" href="#cell_id" x="200" y="350"/>
+        </g>
+    </g>
+</svg>

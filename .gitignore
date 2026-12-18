@@ -1,0 +1,17 @@
+.vscode/
+.idea/
+
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+*.exe
+*.obj
+*.o
+/lab2
+
+Thumbs.db
+.DS_Store

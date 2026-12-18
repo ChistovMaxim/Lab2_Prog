@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="444" height="444" viewBox="0 0 444 444">
+    <g transform="translate(4 4) rotate(4 222 222) translate(222 222)">
+        <rect x="-85" y="-85" width="170" height="170" rx="12" ry="12" fill="#68a8dc" stroke="white" stroke-width="3"/>
+        <circle cx="0" cy="0" r="45" fill="#f15b5b"/>
+        <g transform="translate(45 45) scale(0.2 0.2)">
+            <rect x="-85" y="-85" width="170" height="170" rx="12" ry="12" fill="#215589" stroke="white" stroke-width="3"/>
+            <circle cx="0" cy="0" r="45" fill="#ffd166"/>
+            <g transform="translate(45 45) scale(0.2 0.2)">
+                <rect x="-85" y="-85" width="170" height="170" rx="12" ry="12" fill="#68a8dc" stroke="white" stroke-width="3"/>
+                <circle cx="0" cy="0" r="45" fill="#f15b5b"/>
+                <g transform="translate(45 45) scale(0.2 0.2)">
+                    <rect x="-85" y="-85" width="170" height="170" rx="12" ry="12" fill="#215589" stroke="white" stroke-width="3"/>
+                    <circle cx="0" cy="0" r="45" fill="#ffd166"/>
+                    <g transform="translate(45 45) scale(0.2 0.2)">
+                        <rect x="-85" y="-85" width="170" height="170" rx="12" ry="12" fill="#68a8dc" stroke="white" stroke-width="3"/>
+                        <circle cx="0" cy="0" r="45" fill="#f15b5b"/>
+                        <g transform="translate(45 45) scale(0.2 0.2)">
+                            <rect x="-85" y="-85" width="170" height="170" rx="12" ry="12" fill="#215589" stroke="white" stroke-width="3"/>
+                            <circle cx="0" cy="0" r="45" fill="#ffd166"/>
+                            <g transform="translate(45 45) scale(0.2 0.2)">
+                                <rect x="-85" y="-85" width="170" height="170" rx="12" ry="12" fill="#68a8dc" stroke="white" stroke-width="3"/>
+                                <circle cx="0" cy="0" r="45" fill="#f15b5b"/>
+                                <g transform="translate(45 45) scale(0.2 0.2)">
+                                    <rect x="-85" y="-85" width="170" height="170" rx="12" ry="12" fill="#215589" stroke="white" stroke-width="3"/>
+                                    <circle cx="0" cy="0" r="45" fill="#ffd166"/>
+                                    <g transform="translate(45 45) scale(0.2 0.2)">
+                                        <rect x="-85" y="-85" width="170" height="170" rx="12" ry="12" fill="#68a8dc" stroke="white" stroke-width="3"/>
+                                        <circle cx="0" cy="0" r="45" fill="#f15b5b"/>
+                                        <g transform="translate(45 45) scale(0.2 0.2)">
+                                            <rect x="-85" y="-85" width="170" height="170" rx="12" ry="12" fill="#215589" stroke="white" stroke-width="3"/>
+                                            <circle cx="0" cy="0" r="45" fill="#ffd166"/>
+                                            <g transform="translate(45 45) scale(0.2 0.2)">
+                                                <rect x="-85" y="-85" width="170" height="170" rx="12" ry="12" fill="#68a8dc" stroke="white" stroke-width="3"/>
+                                                <circle cx="0" cy="0" r="45" fill="#f15b5b"/>
+                                                <g transform="translate(45 45) scale(0.2 0.2)">
+                                                    <rect x="-85" y="-85" width="170" height="170" rx="12" ry="12" fill="#215589" stroke="white" stroke-width="3"/>
+                                                    <circle cx="0" cy="0" r="45" fill="#ffd166"/>
+                                                </g>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

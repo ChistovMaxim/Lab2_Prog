@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="600" viewBox="0 0 800 600">
+    <rect x="250" y="210" width="300" height="180" rx="15" ry="15" fill="#479aca" stroke="black" stroke-width="4" transform="translate(0 0) rotate(30 400 300) translate(400 300) scale(1 1) translate(-400 -300)"/>
+</svg>

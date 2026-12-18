@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="600" viewBox="0 0 800 600">
+    <g transform="translate(0 0) rotate(22 400 300) translate(400 300)">
+        <rect x="-85" y="-85" width="170" height="170" rx="12" ry="12" fill="#68a8dc" stroke="white" stroke-width="3"/>
+        <circle cx="0" cy="0" r="45" fill="#f15b5b"/>
+        <g transform="translate(38 38) scale(0.72 0.72)">
+            <rect x="-85" y="-85" width="170" height="170" rx="12" ry="12" fill="#215589" stroke="white" stroke-width="3"/>
+            <circle cx="0" cy="0" r="45" fill="#ffd166"/>
+            <g transform="translate(38 38) scale(0.72 0.72)">
+                <rect x="-85" y="-85" width="170" height="170" rx="12" ry="12" fill="#68a8dc" stroke="white" stroke-width="3"/>
+                <circle cx="0" cy="0" r="45" fill="#f15b5b"/>
+                <g transform="translate(38 38) scale(0.72 0.72)">
+                    <rect x="-85" y="-85" width="170" height="170" rx="12" ry="12" fill="#215589" stroke="white" stroke-width="3"/>
+                    <circle cx="0" cy="0" r="45" fill="#ffd166"/>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
